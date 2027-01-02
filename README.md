@@ -1,4 +1,4 @@
-# SupportDesk Lab
+# CueSmalt
 
 A self-contained customer support training simulator for practicing written support workflows in four independent, platform-inspired workspaces.
 
